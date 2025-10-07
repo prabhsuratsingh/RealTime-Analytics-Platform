@@ -4,4 +4,9 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "confluent-kafka>=2.11.1",
+    "fastapi>=0.118.0",
+    "psycopg2>=2.9.10",
+    "redis>=6.4.0",
+]
