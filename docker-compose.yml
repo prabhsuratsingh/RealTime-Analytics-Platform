@@ -57,3 +57,13 @@ services:
       - "3000:3000"
     depends_on:
       - prometheus
+
+  faust:
+    image: python:3.10-slim
+    volumes:
+      - .:/app
+    working_dir: /app
+    command: ["python", "faust_app.py", "worker", "-l", "info"]
+    depends_on:
+      - kafka
+
